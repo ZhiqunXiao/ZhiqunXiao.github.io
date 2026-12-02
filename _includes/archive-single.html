@@ -42,6 +42,8 @@
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.type == 'manuscript' %}
           <p>{{ post.type | capitalize }}, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif post.type == 'coauthored' %}
+          <p><span style="font-size:0.8em; color:#888; border:1px solid #ccc; border-radius:3px; padding:0 0.4em; margin-right:0.4em">co-author</span>In <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
           <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.date %}
@@ -54,11 +56,14 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.citation and post.paperurl and post.slidesurl %}
+    {% comment %}空字符串在 Liquid 里是真值，先归一化，避免渲染出 href="" 的空链接{% endcomment %}
+    {% assign has_paper = post.paperurl | default: '' %}
+    {% assign has_slides = post.slidesurl | default: '' %}
+    {% if post.citation and has_paper != '' and has_slides != '' %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.citation and post.paperurl %}
+    {% elsif post.citation and has_paper != '' %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a></p>
-    {% elsif post.citation and post.slidesurl %}
+    {% elsif post.citation and has_slides != '' %}
       <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.slidesurl }}">Download Slides</a></p>
     {% elsif post.citation %}
       <p>Recommended citation: {{ post.citation }}</p>
