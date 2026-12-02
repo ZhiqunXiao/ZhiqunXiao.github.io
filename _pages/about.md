@@ -45,6 +45,12 @@ Outside research I hike, play table tennis and swim — partly because they are 
 
 **Published**
 
+- **AReM-Plan: An Agenda-Guided Neuro-Symbolic Framework for Safe Embodied Task Planning**
+  *Zhiqun Xiao* (first author), et al.
+  Accepted at the *AAAI Conference on Artificial Intelligence (AAAI 2027)*, 2026.
+
+  LLMs are remarkably good at high-level task planning, but their probabilistic nature offers no guarantee that a generated plan is *safe*. AReM-Plan separates the problem into three stages: an **Agenda** stage where the LLM specifies only what must be achieved and in what order, a **Realize** stage that grounds this into symbolic action schemas, and a **Monitor** stage that independently replays the resulting trajectory and rejects anything that violates the temporal safety constraints. On 150 VirtualHome tasks across six LLM backbones, this raises the average safe success rate from 0.387 (strongest baseline) to **0.859**, with the margin widening on longer-horizon tasks.
+
 - **[OCP: An Online Contingent Planning Method for Robot Tasks with Incomplete Knowledge](https://doi.org/10.1007/978-981-97-5675-9_4)**
   *Zhiqun Xiao*, Shuo Yang, Yuanzhou Xue, Shuo Wang, Xinjun Mao.
   In *Advanced Intelligent Computing Technology and Applications (ICIC 2024)*, Lecture Notes in Computer Science, vol. 14879, pp. 39–50. Springer, 2024.

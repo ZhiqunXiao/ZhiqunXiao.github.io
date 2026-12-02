@@ -73,12 +73,11 @@ Interests
 Publications
 ======
 **Published**
+* **AReM-Plan: An Agenda-Guided Neuro-Symbolic Framework for Safe Embodied Task Planning**, *Z. Xiao* (first author), et al.
+  *AAAI Conference on Artificial Intelligence (AAAI 2027)*, accepted, 2026.
 * **OCP: An Online Contingent Planning Method for Robot Tasks with Incomplete Knowledge**, *Z. Xiao*, S. Yang, Y. Xue, S. Wang, X. Mao.
   *Advanced Intelligent Computing Technology and Applications (ICIC 2024)*, Lecture Notes in Computer Science, vol. 14879, pp. 39–50, Springer, 2024. [DOI](https://doi.org/10.1007/978-981-97-5675-9_4)
 
 **Manuscripts**
 * **Optimizing Contingent Plans with Parallel Relations and Leveled Plan Graphs** (POCP), *Z. Xiao* (first author), 2024. Unpublished manuscript.
-
-**Under Review**
-* **A manuscript on safe robot task planning** (first author), 2026. Under double-blind peer review; title and venue withheld.
 
