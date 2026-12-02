@@ -9,6 +9,12 @@ redirect_from:
 
 I am a Ph.D. student in Software Engineering at [National University of Defense Technology](https://www.nudt.edu.cn/), Changsha, China.
 
+<div style="border-left:4px solid #1A6EBC; background:#f4f8fd; padding:0.8em 1em; margin:1.2em 0; border-radius:4px">
+  <strong>Seeking a visiting research position (CSC-funded), July 2027 – July 2028</strong><br>
+  I am looking for a host group for a CSC-funded joint-training visit of <strong>12 months</strong> (duration can be adjusted), working on safe embodied task planning and execution, agentic robots, or VLA models. I have hands-on experience deploying AI algorithms on real hardware and would be glad to contribute to an ongoing project.<br>
+  If your group might host me, I would be very happy to hear from you: <a href="mailto:xiaozhiqun@nudt.edu.cn">xiaozhiqun@nudt.edu.cn</a>
+</div>
+
 ## About Me
 
 I came to robotics through building electric racing cars. As an undergraduate in Vehicle Engineering at Central South University, I joined the university's Formula Student team, and I served as assistant technical director to co-operate with other teamates to build an electric racing car from scratch each year; in 2019 the team won the **First Prize at the NIO Cup China Electric Formula Student Competition (FSEC)** in Zhuhai. That is where I first built a comprehensive engineering system and learned how to work effectively with others.
@@ -33,8 +39,10 @@ If you would like the full record — degrees, awards, publications and skills �
 </TABLE>
 
 <div style="margin:1.2em 0 0.4em 0">
-  <img src="/images/projects/mecanum-robot-2021.jpg" alt="Mecanum-wheel robot built for the 2021 Engineering Training Competition" style="width:72%; max-width:620px; border-radius:4px; display:block">
-  <div style="font-size:0.78em; color:#666; padding-top:4px">The mecanum-wheel robot I built for the 2021 Engineering Training Competition —</br>Second Prize, Central South University. Built on Arduino: motor control, the pan-tilt vision module and the wiring were all developed from scratch, with the vision module providing the visual feedback for autonomous navigation.</div>
+  <img src="/images/projects/mecanum-robot-2021.jpg"
+       alt="Mecanum-wheel robot built for the 2021 Engineering Training Competition"
+       style="width:50%; max-width:620px; border-radius:4px; display:block; margin:0 auto;">
+  <div style="font-size:0.78em; color:#666; padding-top:4px">The mecanum-wheel robot I built for the 2021 Engineering Training Competition and won Second Prize when in Central South University. Built on Arduino: motor control, the pan-tilt vision module and the wiring were all developed from scratch, with the vision module providing the visual feedback for autonomous navigation.</div>
 </div>
 
 ## Beyond the Lab
@@ -58,8 +66,13 @@ Outside research I hike, play table tennis and swim — partly because they are 
   Robot tasks are often specified against an initial state the robot cannot fully observe, and classical planning does not handle the resulting uncertainty. This paper presents an online contingent planning method that interleaves planning and execution: rather than committing to a full offline plan, the robot senses, updates what it believes about the world, and replans as new information arrives. This lets the robot still find a feasible plan when its knowledge of the initial state is incomplete.
 
 <div style="margin:0.8em 0 0.2em 0">
-  <video src="/images/videos/ocp-demo.mp4" poster="/images/videos/ocp-poster.jpg" controls preload="none" style="width:78%; max-width:660px; border-radius:4px; display:block"></video>
-  <div style="font-size:0.78em; color:#666; padding-top:4px">OCP running on the TiaGo robot: the plan is revised as observations arrive (Part I), followed by a comparison with CFF and DESPOT in planning and execution time (Part II).</div>
+  <video src="/images/videos/ocp-demo.mp4"
+         poster="/images/videos/ocp-poster.jpg"
+         controls preload="none"
+         style="width:78%; max-width:660px; border-radius:4px; display:block; margin:0 auto;"></video>
+  <div style="font-size:0.78em; color:#666; padding-top:4px; text-align:center">
+    OCP running on the TiaGo robot: the plan is revised as observations arrive (Part I), followed by a comparison with CFF and DESPOT in planning and execution time (Part II).
+  </div>
 </div>
 
 **Unpublished manuscripts**
