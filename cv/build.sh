@@ -31,8 +31,9 @@ print(f"{h - max(ys):.1f}")')
 
   echo "==> $src -> 页数: $pages，底部余量: ${remain}pt"
 
-  [ "$pages" = "1" ] || \
-    echo "警告：$src 变成了 $pages 页。可调小 $src 里的 \\enlargethispage 或精简内容。" >&2
+  if [ "$pages" != "1" ]; then
+    echo "==> 提示：$src 为 $pages 页（当前有意保持两页）；如需回到单页，可精简条目或调整间距。" >&2
+  fi
   python3 -c "import sys; sys.exit(0 if float('$remain') > 8 else 1)" || \
     echo "警告：$src 底部余量不足 8pt，打印可能贴边。" >&2
 
